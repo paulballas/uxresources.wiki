@@ -4,12 +4,13 @@ List of resources for creating and learning user experience design. This list is
 ##Table of Contents
 - [Blogs](#blogs)
 - [Books](#books)
--	[Companies](#companies)
+-	[Online Resources](#online-resources)
 
 <a name="blogs"/>
 ##Blogs
 
 ####General UX
+- [User Interface Engineering](http://www.uie.com/)
 -	[A List Apart](http://alistapart.com/)
 -	[Boxes and Arrows](http://boxesandarrows.com/)
 -	[User Experience Magazine](http://uxpamagazine.org/)
@@ -35,6 +36,8 @@ List of resources for creating and learning user experience design. This list is
 - [Lean UX](http://shop.oreilly.com/product/0636920021827.do)
 - [Don't Make Me Think](http://www.amazon.com/gp/product/0321965515/)
 - [A Web for Everyone: Designing Accessible User Experiences](http://rosenfeldmedia.com/books/a-web-for-everyone/)
+- [Design for Hackers](http://www.amazon.com/Design-Hackers-Reverse-Engineering-Beauty/dp/1119998956)
+- [Emotional Design: Why We Love (or Hate) Everyday Things](http://www.amazon.com/Emotional-Design-Love-Everyday-Things/dp/0465051367)
 
 ####Usability Research & Testing
 - [Why We Fail](http://rosenfeldmedia.com/books/why-we-fail/)
@@ -49,7 +52,11 @@ List of resources for creating and learning user experience design. This list is
 - [HOOKED](http://www.amazon.com/exec/obidos/ASIN/1591847788/hooked-us-20)
 - [Designing for Behavior Change: Applying Psychology and Behavioral Economics](http://www.amazon.com/Designing-Behavior-Change-Psychology-Behavioral/dp/1449367623/)
 - [Nudge: Improving Decisions About Health, Wealth, and Happiness](http://www.amazon.com/Nudge-Improving-Decisions-Health-Happiness/dp/014311526X)
-- [#Free][Dr. Robert Cialdini and 6 principles of persuasion](http://www.influenceatwork.com/wp-content/uploads/2012/02/E_Brand_principles.pdf)
+- #Free [Dr. Robert Cialdini and 6 principles of persuasion](http://www.influenceatwork.com/wp-content/uploads/2012/02/E_Brand_principles.pdf)
 
-<a name="companies"/>
-##Companies
+<a name="online-resources"/>
+##Online Resources
+- [UX Apprentice](http://www.uxapprentice.com/)
+- [Career Foundry(UX)](https://careerfoundry.com/courses/ux-design)
+- [edX](https://www.edx.org/)
+- [coursera](https://www.coursera.org/)
