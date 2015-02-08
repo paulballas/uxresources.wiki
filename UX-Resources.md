@@ -23,6 +23,7 @@ List of resources for creating and learning user experience design. This list is
 - [52 Weeks of UX](http://52weeksofux.com/)
 - [UX Booth](http://www.uxbooth.com/)
 - [KONIGI](http://konigi.com/)
+- [HeyDesigner](http://heydesigner.com/)
 
 #####Behavorial Psych/Econ Design
 [Nir & Far](http://www.nirandfar.com/)
@@ -60,3 +61,4 @@ List of resources for creating and learning user experience design. This list is
 - [Career Foundry(UX)](https://careerfoundry.com/courses/ux-design)
 - [edX](https://www.edx.org/)
 - [coursera](https://www.coursera.org/)
+- [Designer Hangout](http://www.designerhangout.co/)
