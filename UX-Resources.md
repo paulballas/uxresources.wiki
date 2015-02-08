@@ -7,12 +7,12 @@ Books
 Companies
 
 ##Blogs
-[A List Apart](http://alistapart.com/)
-[Boxes and Arrows](http://boxesandarrows.com/)
-[User Experience Magazine](http://uxpamagazine.org/)
-[Smashing Magazine (UX)](http://www.smashingmagazine.com/category/uxdesign/)
-[UX Matters](http://www.uxmatters.com/index.php)
-[UX Pin Blog](http://blog.uxpin.com/)
-[Nielsen Norman Group](http://www.nngroup.com/)
-[UX Magazine](http://uxmag.com/)
-[Designmodo](http://designmodo.com/)
+-	[A List Apart](http://alistapart.com/)
+-	[Boxes and Arrows](http://boxesandarrows.com/)
+-	[User Experience Magazine](http://uxpamagazine.org/)
+-	[Smashing Magazine (UX)](http://www.smashingmagazine.com/category/uxdesign/)
+-	[UX Matters](http://www.uxmatters.com/index.php)
+-	[UX Pin Blog](http://blog.uxpin.com/)
+-	[Nielsen Norman Group](http://www.nngroup.com/)
+-	[UX Magazine](http://uxmag.com/)
+-	[Designmodo](http://designmodo.com/)
