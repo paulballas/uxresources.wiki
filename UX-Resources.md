@@ -1,2 +1,2 @@
 # UX Resources
-List of resources for creating and learning user experience design. This list is started by 
+List of resources for creating and learning user experience design. This list is started by [Paul Ballas](https://github.com/paulballas/) but intended to be a community project. All our welcome to fork and submit a pull request.
