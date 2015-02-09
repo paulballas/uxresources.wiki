@@ -24,6 +24,8 @@ List of resources for creating and learning user experience design. This list is
 - [UX Booth](http://www.uxbooth.com/)
 - [KONIGI](http://konigi.com/)
 - [HeyDesigner](http://heydesigner.com/)
+- [A visual vocabulary for describing information architecture and interaction design](http://www.jjg.net/ia/visvocab/)
+
 
 #####Behavorial Psych/Econ Design
 [Nir & Far](http://www.nirandfar.com/)
