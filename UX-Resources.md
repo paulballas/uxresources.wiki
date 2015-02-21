@@ -72,7 +72,7 @@ List of resources for creating and learning user experience design. This list is
 - [HOOKED](http://www.amazon.com/exec/obidos/ASIN/1591847788/hooked-us-20)
 - [Designing for Behavior Change: Applying Psychology and Behavioral Economics](http://www.amazon.com/Designing-Behavior-Change-Psychology-Behavioral/dp/1449367623/)
 - [Nudge: Improving Decisions About Health, Wealth, and Happiness](http://www.amazon.com/Nudge-Improving-Decisions-Health-Happiness/dp/014311526X)
-- #Free [Dr. Robert Cialdini and 6 principles of persuasion](http://www.influenceatwork.com/wp-content/uploads/2012/02/E_Brand_principles.pdf)
+- [Dr. Robert Cialdini and 6 principles of persuasion](http://www.influenceatwork.com/wp-content/uploads/2012/02/E_Brand_principles.pdf)
 - [Neuro Web Design: What Makes Them Click?](http://www.amazon.com/Neuro-Web-Design-Makes-Click/dp/0321603605/)
 - [100 Things Every Designer Needs to Know About People](http://www.amazon.com/Things-Designer-People-Voices-Matter/dp/0321767535/)
 - [The Power of Habit](http://charlesduhigg.com/the-power-of-habit/)
