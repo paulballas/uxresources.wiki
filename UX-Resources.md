@@ -4,22 +4,23 @@ List of resources for creating and learning user experience design. This list is
 ##Table of Contents
 - [Blogs](#blogs)
 - [Books](#books)
--	[Online Resources](#online-resources)
+- [Online Resources](#online-resources)
+- [Tools](#tools)
 
 <a name="blogs"/>
 ##Blogs
 
 #####General UX
 - [User Interface Engineering](http://www.uie.com/)
--	[A List Apart](http://alistapart.com/)
--	[Boxes and Arrows](http://boxesandarrows.com/)
--	[User Experience Magazine](http://uxpamagazine.org/)
--	[Smashing Magazine (UX)](http://www.smashingmagazine.com/category/uxdesign/)
--	[UX Matters](http://www.uxmatters.com/index.php)
--	[UX Pin Blog](http://blog.uxpin.com/)
--	[Nielsen Norman Group](http://www.nngroup.com/)
--	[UX Magazine](http://uxmag.com/)
--	[Designmodo](http://designmodo.com/)
+- [A List Apart](http://alistapart.com/)
+- [Boxes and Arrows](http://boxesandarrows.com/)
+- [User Experience Magazine](http://uxpamagazine.org/)
+- [Smashing Magazine (UX)](http://www.smashingmagazine.com/category/uxdesign/)
+- [UX Matters](http://www.uxmatters.com/index.php)
+- [UX Pin Blog](http://blog.uxpin.com/)
+- [Nielsen Norman Group](http://www.nngroup.com/)
+- [UX Magazine](http://uxmag.com/)
+- [Designmodo](http://designmodo.com/)
 - [52 Weeks of UX](http://52weeksofux.com/)
 - [UX Booth](http://www.uxbooth.com/)
 - [KONIGI](http://konigi.com/)
@@ -58,9 +59,24 @@ List of resources for creating and learning user experience design. This list is
 - #Free [Dr. Robert Cialdini and 6 principles of persuasion](http://www.influenceatwork.com/wp-content/uploads/2012/02/E_Brand_principles.pdf)
 
 <a name="online-resources"/>
-##Online Resources
+##Learning Resources
 - [UX Apprentice](http://www.uxapprentice.com/)
 - [Career Foundry(UX)](https://careerfoundry.com/courses/ux-design)
 - [edX](https://www.edx.org/)
 - [coursera](https://www.coursera.org/)
 - [Designer Hangout](http://www.designerhangout.co/)
+
+<a name="tools"/>
+##Tools
+- [Optimizely - Quick and simple A/B tests](https://www.optimizely.com/)
+- [5 Second Test - Landing page optimization & first impressions ](http://fivesecondtest.com/)
+- [Usertesting.com - remote usability testing](http://www.usertesting.com/)
+- [youeye.com - remote agile and usability testing](https://www.youeye.com/)
+- [Clicktale - mouse tracking and usability heatmaps](http://www.clicktale.com/)
+- [Morae - remote usability testing](http://www.techsmith.com/morae.html)
+- [Try my UI - remote usability testing](https://www.trymyui.com/)
+
+
+
+
+
