@@ -62,6 +62,7 @@ List of resources for creating and learning user experience design. This list is
 - [Emotional Design: Why We Love (or Hate) Everyday Things](http://www.amazon.com/Emotional-Design-Love-Everyday-Things/dp/0465051367)
 - [Thinking Fast & Slow](http://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555/)
 - [Predictably Irrational](http://www.amazon.com/Predictably-Irrational-Revised-Expanded-Decisions/dp/0061353248/)
+- [Well-Designed: How to Use Empathy to Create Products People Love](http://www.amazon.com/gp/product/1625274793/)
 
 #####Usability Research & Testing
 - [Why We Fail](http://rosenfeldmedia.com/books/why-we-fail/)
