@@ -28,6 +28,9 @@ List of resources for creating and learning user experience design. This list is
 - [A visual vocabulary for describing information architecture and interaction design](http://www.jjg.net/ia/visvocab/)
 - [Persuasive Design](http://www.persuasive.eu/)
 - [Sebastian Deterding’s Coding Conduct (Persuasive Design for digital media](http://codingconduct.cc/)
+- [Luke Wroblewski](http://www.lukew.com/)
+- [UX Movement](http://uxmovement.com/)
+- [Usability Post](http://usabilitypost.com/)
 
 
 #####Behavorial Psych/Econ Design
