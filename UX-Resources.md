@@ -42,6 +42,7 @@ List of resources for creating and learning user experience design. This list is
 - [Team W](http://www.blog.theteamw.com/)
 - [UI Patterns](http://ui-patterns.com/)
 - [PSY Blog](http://www.spring.org.uk/)
+- [Learn Behavior Design](http://www.learnbehaviordesign.com/)
 
 #####Dark UI (against this)
 - [Dark Patterns: fighting user deception worldwide](http://darkpatterns.org/)
