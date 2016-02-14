@@ -10,7 +10,7 @@ List of resources for creating and learning user experience design. This list is
 <a name="blogs"/>
 ##Blogs
 
-#####General UX
+#####General UX blogs
 - [User Interface Engineering](http://www.uie.com/)
 - [A List Apart](http://alistapart.com/)
 - [Boxes and Arrows](http://boxesandarrows.com/)
@@ -33,7 +33,7 @@ List of resources for creating and learning user experience design. This list is
 - [Usability Post](http://usabilitypost.com/)
 
 
-#####Behavorial Psych/Econ Design
+#####Behavorial Psych/Econ blogs
 - [Nir & Far](http://www.nirandfar.com/)
 - [Dan Ariely](http://danariely.com/category/blog/)
 - [Behavior Model - BJ Fogg](http://www.behaviormodel.org/)
@@ -44,7 +44,7 @@ List of resources for creating and learning user experience design. This list is
 - [PSY Blog](http://www.spring.org.uk/)
 - [Learn Behavior Design](http://www.learnbehaviordesign.com/)
 
-#####Dark UI (against this)
+#####Dark UI blogs
 - [Dark Patterns: fighting user deception worldwide](http://darkpatterns.org/)
 - [Dark Patterns in UI and Website Design](http://webdesign.tutsplus.com/articles/dark-patterns-in-ui-and-website-design--webdesign-8506)
 - [Evil By Design](http://evilbydesign.info/)
@@ -53,7 +53,7 @@ List of resources for creating and learning user experience design. This list is
 <a name="books"/>
 ##Books
 
-#####General UX
+#####General UX books
 - [The Design of Everyday Things](http://www.amazon.com/Design-Everyday-Things-Donald-Norman/dp/0465067107)
 - [Lean UX](http://shop.oreilly.com/product/0636920021827.do)
 - [Don't Make Me Think](http://www.amazon.com/gp/product/0321965515/)
@@ -64,15 +64,15 @@ List of resources for creating and learning user experience design. This list is
 - [Predictably Irrational](http://www.amazon.com/Predictably-Irrational-Revised-Expanded-Decisions/dp/0061353248/)
 - [Well-Designed: How to Use Empathy to Create Products People Love](http://www.amazon.com/gp/product/1625274793/)
 
-#####Usability Research & Testing
+#####Usability research & testing books
 - [Why We Fail](http://rosenfeldmedia.com/books/why-we-fail/)
 - [Eye Tracking the User Experience: A Practical Guide to Research](http://rosenfeldmedia.com/books/eye-tracking-the-user-experience/)
 - [Interviewing Users: How to Uncover Compelling Insights](http://rosenfeldmedia.com/books/interviewing-users/)
 
-#####Mobile
+#####Mobile books
 - [The Mobile Frontier: A Guide for Designing Mobile Experiences](http://rosenfeldmedia.com/books/the-mobile-frontier/)
 
-#####Behavorial Psych/Econ Design
+#####Behavorial Psych/Econ books
 - [Persuasive Technology: Using Computers to Change What We Think and Do ](http://www.amazon.com/Persuasive-Technology-Computers-Interactive-Technologies/dp/1558606432)
 - [HOOKED](http://www.amazon.com/exec/obidos/ASIN/1591847788/hooked-us-20)
 - [Designing for Behavior Change: Applying Psychology and Behavioral Economics](http://www.amazon.com/Designing-Behavior-Change-Psychology-Behavioral/dp/1449367623/)
@@ -88,7 +88,7 @@ List of resources for creating and learning user experience design. This list is
 
 
 <a name="learning"/>
-##Learning
+##Learning online
 - [UX Apprentice](http://www.uxapprentice.com/)
 - [Career Foundry(UX)](https://careerfoundry.com/courses/ux-design)
 - [edX](https://www.edx.org/)
@@ -100,19 +100,19 @@ List of resources for creating and learning user experience design. This list is
 <a name="tools"/>
 ##Tools
 
-#####Wireframes
+#####Wireframing tools
 - [Sketch](http://sketchapp.com/)
 - [Omnigraffle](https://www.omnigroup.com/omnigraffle)
 - [Mockingbird](https://gomockingbird.com/)
 - [Balsamiq](https://balsamiq.com/)
 
-#####Prototyping
+#####Prototyping tools
 - [Principle](http://principleformac.com/)
 - [InVision](http://www.invisionapp.com/)
 - [POP](https://popapp.in/)
 - [Axure](http://www.axure.com/)
 
-#####Usability Testing
+#####Usability testing tools
 - [Optimizely - Quick and simple A/B tests](https://www.optimizely.com/)
 - [5 Second Test - Landing page optimization & first impressions ](http://fivesecondtest.com/)
 - [Usertesting.com - remote usability testing](http://www.usertesting.com/)
@@ -121,7 +121,7 @@ List of resources for creating and learning user experience design. This list is
 - [Morae - remote usability testing](http://www.techsmith.com/morae.html)
 - [Try my UI - remote usability testing](https://www.trymyui.com/)
 
-#####Behavorial Psych/Econ Design
+#####Behavorial Psych/Econ tool kits
 - [Mental Notes - 50 insights from psychology into an easy reference and brainstorming tool](http://getmentalnotes.com/)
 - [Design with Intent Psychology Cards](http://www.danlockton.com/dwi/Download_the_cards)
 - [A Practitioner’s Guide To Nudging](http://www.rotman.utoronto.ca/-/media/Images/Programs-and-Areas/behavioural-economics/GuidetoNudging-Rotman-Mar2013.pdf)
