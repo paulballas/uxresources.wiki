@@ -4,7 +4,7 @@ List of resources for creating and learning user experience design. This list is
 ##Table of Contents
 - [Blogs](#blogs)
 - [Books](#books)
-- [Online Resources](#online-resources)
+- [Learning](#learning)
 - [Tools](#tools)
 
 <a name="blogs"/>
@@ -87,8 +87,8 @@ List of resources for creating and learning user experience design. This list is
 -[Habit: The 95% of Behavior Marketers Ignore](http://www.amazon.com/Habit-95-Behavior-Marketers-Ignore/dp/013707011X/)
 
 
-<a name="online-resources"/>
-##Learning Resources
+<a name="learning"/>
+##Learning
 - [UX Apprentice](http://www.uxapprentice.com/)
 - [Career Foundry(UX)](https://careerfoundry.com/courses/ux-design)
 - [edX](https://www.edx.org/)
