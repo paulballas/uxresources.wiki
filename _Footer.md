@@ -1,4 +1,4 @@
-###UX Resources
+### UX Resources
 
-####Author
+#### Author
 [Paul Ballas](https://github.com/paulballas/)
