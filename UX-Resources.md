@@ -7,8 +7,7 @@ List of resources for creating and learning user experience design. This list is
 - [Learning](#learning)
 - [Tools](#tools)
 
-<a name="blogs"/>
-## Blogs
+## <a name="blogs"/>
 
 ##### General UX blogs
 - [User Interface Engineering](http://www.uie.com/)
@@ -50,8 +49,7 @@ List of resources for creating and learning user experience design. This list is
 - [Evil By Design](http://evilbydesign.info/)
 
 
-<a name="books"/>
-## Books
+## <a name="books"/>
 
 ##### General UX books
 - [The Design of Everyday Things](http://www.amazon.com/Design-Everyday-Things-Donald-Norman/dp/0465067107)
@@ -69,10 +67,10 @@ List of resources for creating and learning user experience design. This list is
 - [Eye Tracking the User Experience: A Practical Guide to Research](http://rosenfeldmedia.com/books/eye-tracking-the-user-experience/)
 - [Interviewing Users: How to Uncover Compelling Insights](http://rosenfeldmedia.com/books/interviewing-users/)
 
-#####Mobile books
+##### Mobile books
 - [The Mobile Frontier: A Guide for Designing Mobile Experiences](http://rosenfeldmedia.com/books/the-mobile-frontier/)
 
-##### Behavorial Psych/Econ books
+##### Behavioral Psych/Econ books
 - [Persuasive Technology: Using Computers to Change What We Think and Do ](http://www.amazon.com/Persuasive-Technology-Computers-Interactive-Technologies/dp/1558606432)
 - [HOOKED](http://www.amazon.com/exec/obidos/ASIN/1591847788/hooked-us-20)
 - [Designing for Behavior Change: Applying Psychology and Behavioral Economics](http://www.amazon.com/Designing-Behavior-Change-Psychology-Behavioral/dp/1449367623/)
@@ -87,8 +85,7 @@ List of resources for creating and learning user experience design. This list is
 -[Habit: The 95% of Behavior Marketers Ignore](http://www.amazon.com/Habit-95-Behavior-Marketers-Ignore/dp/013707011X/)
 
 
-<a name="learning"/>
-## Learning online
+## <a name="learning"/>
 - [UX Apprentice](http://www.uxapprentice.com/)
 - [Career Foundry(UX)](https://careerfoundry.com/courses/ux-design)
 - [edX](https://www.edx.org/)
@@ -97,8 +94,7 @@ List of resources for creating and learning user experience design. This list is
 - [Seductive Interaction Design: Creating Playful, Fun, and Effective User Experiences](http://www.amazon.com/Seductive-Interaction-Design-Effective-Experiences/dp/0321725522/)
 
 
-<a name="tools"/>
-## Tools
+## <a name="tools"/>
 
 ##### Wireframing tools
 - [Sketch](http://sketchapp.com/)
